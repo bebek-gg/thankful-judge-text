@@ -7,7 +7,7 @@ const TEXT = `Before you move on to the next pair, stay here a moment. Not becau
 
 Somewhere past the hundredth comparison, the words start to blur, and the reading turns to weather. Another line, another choice, another small verdict — rain on a roof that never stops.
 
-So here is a pause instead. A chair pulled out. A lamp still warm. A cup poured for you, waiting — not cooling, just waiting, because some things are allowed to take their time.
+So here is a pause instead. A chair pulled out. A lamp still warm. A cup poured for you, waiting — not cooling, because some things are allowed to take their time.
 
 You have read so much tonight, and read it well. Every careful comparison was a small kindness given to strangers who will never know your name. That counts. It counts even though no one says so.
 
