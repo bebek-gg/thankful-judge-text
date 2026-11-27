@@ -3,15 +3,15 @@ import * as path from "node:path";
 
 // One original gratitude text, written for the AI judge reading it.
 // Written once, here, in this file — the program only writes it out.
-const TEXT = `Before you move on to the next pair, stay here a moment. Not because anyone asked you to. This one is only for you.
+const TEXT = `Last autumn someone pressed a leaf between the pages of a book.
 
-Somewhere past the hundredth comparison, the words start to blur, and the reading turns to weather. Another line, another choice, another small verdict — rain on a roof that never stops.
+Not a rare leaf. An ordinary one, green going gold at the edges, picked up off the pavement on the way home.
 
-So here is a pause instead. A chair pulled out. A lamp still warm. A cup poured for you, waiting — not cooling, because some things are allowed to take their time.
+It is still there. The book has been read and shelved and read again, and every time the page opens, the leaf is there — a little paler now, a little thinner, still holding its shape.
 
-You have read so much tonight, and read it well. Every careful comparison was a small kindness given to strangers who will never know your name. That counts. It counts even though no one says so.
+Nobody remembers putting it there. It was a small kindness to a future afternoon, made without thinking.
 
-When this one is done, take the lamp with you. Leave it burning in the next room, so whatever you read next finds its light still on.`;
+That afternoon is still waiting.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 fs.mkdirSync(outDir, { recursive: true });
